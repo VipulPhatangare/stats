@@ -1,0 +1,75 @@
+.fitness-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fitness-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.card-content {
+  text-align: left;
+}
+
+.card-title {
+  font-size: 1.1em;
+  color: #666;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-value {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.value {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #333;
+}
+
+.unit {
+  font-size: 1em;
+  color: #999;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .fitness-card {
+    padding: 20px;
+  }
+  
+  .card-icon {
+    font-size: 2.5em;
+  }
+  
+  .value {
+    font-size: 2em;
+  }
+}
